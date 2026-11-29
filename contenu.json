@@ -113,27 +113,34 @@
       "description_google": "Bouger et se faire masser régulièrement : quelques repères pour prendre soin de soi tout au long de l'année."
     },
     "cabinet": {
-      "titre": "Le cabinet, à Gaël et à Guidel",
+      "titre": "Les cabinets, à Gaël et à Guidel",
       "introduction": "",
       "photo": "",
       "photo_description": "",
-      "titre_google": "Cabinet de massage à Gaël et à Guidel | À la douce heure",
+      "titre_google": "Cabinets de massage à Gaël et à Guidel | À la douce heure",
       "description_google": "Le cabinet de massage bien-être à Gaël (35) : photos, adresse, accès et horaires. Massages possibles également à Guidel (56)."
     }
   },
 
   "accueil": {
     "titre": "Massages ayurvédiques à l'huile chaude",
-    "texte": "Prendre soin de soi à tout âge de la vie, le temps d'un massage à Gaël.",
+    "texte": "Prendre soin de soi à tout âge de la vie, le temps d'un massage à Gaël ou à Guidel.",
     "photo": "images/cabinet-table-entree.jpg",
     "photo_description": "La salle de massage vue depuis l'entrée : la table, les rideaux blancs et une suspension en rotin allumée",
+    "cabinets": {
+      "titre": "Deux cabinets pour vous accueillir",
+      "texte": "À Gaël, en Ille-et-Vilaine, et à Guidel, dans le Morbihan, près de la mer. Choisissez celui qui vous convient le mieux.",
+      "gael": { "photo": "images/cabinet-table-rideau.jpg", "photo_description": "La salle de massage à Gaël : la table et le rideau blanc" },
+      "guidel": { "photo": "images/guidel-salon-secondaire.jpg", "photo_description": "La salle de massage à Guidel : la table, une table basse ronde et des rideaux blancs" },
+      "rendez_vous_titre": "Rendez-vous"
+    },
     "tuiles": [
       { "titre": "Les massages", "texte": "Pour chaque âge de la vie, du tout-petit à la personne âgée.", "page": "massages.html", "photo": "images/massage-mains.jpg" },
       { "titre": "Tarifs", "texte": "Vous choisissez la durée selon vos besoins.", "page": "tarifs.html", "photo": "images/ambiance-fleur-serviette.jpg" },
       { "titre": "Plaisirs d'offrir", "texte": "Offrez à vos proches un instant de détente et de lâcher-prise.", "page": "plaisirs-d-offrir.html", "photo": "images/carte-cadeau-bouquet.jpg" },
       { "titre": "Derrière les mains", "texte": "Bonjour, je suis Nathalie.", "page": "derriere-les-mains.html", "photo": "images/portrait-nathalie.jpg" },
       { "titre": "Prendre soin de soi", "texte": "Bouger, et s'accorder ce temps tout au long de l'année.", "page": "prendre-soin-de-soi.html", "photo": "images/ambiance-galets-mer.jpg" },
-      { "titre": "Le cabinet", "texte": "À Gaël et à Guidel.", "page": "cabinet.html", "photo": "images/cabinet-table-ambiance.jpg" }
+      { "titre": "Les cabinets", "texte": "À Gaël et à Guidel.", "page": "cabinet.html", "photo": "images/cabinet-table-ambiance.jpg" }
     ]
   },
 

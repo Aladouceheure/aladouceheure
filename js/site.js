@@ -147,10 +147,15 @@
     return txt(cab.adresse_ligne1) + "<br>" + txt(cab.code_postal) + " " + txt(cab.ville);
   }
 
+  // Pied de page : les adresses des deux cabinets (Gaël et Guidel), puis téléphone et e-mail
   function remplirPied(c) {
-    remplir("#pied-adresse", adresseHtml(c.cabinet) +
-      (rempli(c.contact.telephone) ? '<br><a href="tel:' + echapper(c.contact.telephone.replace(/[^\d+]/g, "")) + '">' + txt(c.contact.telephone) + "</a>" : "") +
-      (rempli(c.contact.email) && !aCompleter(c.contact.email) ? '<br><a href="mailto:' + echapper(c.contact.email) + '">' + txt(c.contact.email) + "</a>" : ""));
+    var lieux = [c.cabinet, c.cabinet_guidel].filter(function (cab) { return cab && rempli(cab.adresse_ligne1); });
+    var contact = [];
+    if (rempli(c.contact.telephone)) contact.push('<a href="tel:' + echapper(c.contact.telephone.replace(/[^\d+]/g, "")) + '">' + txt(c.contact.telephone) + "</a>");
+    if (rempli(c.contact.email) && !aCompleter(c.contact.email)) contact.push('<a href="mailto:' + echapper(c.contact.email) + '">' + txt(c.contact.email) + "</a>");
+    remplir("#pied-adresse", lieux.map(function (cab) {
+      return '<span class="pied__lieu">' + icone("map-pin") + "<span>" + txt(cab.adresse_ligne1) + ", " + txt(cab.code_postal) + " " + txt(cab.ville) + "</span></span>";
+    }).join("") + (contact.length ? '<span class="pied__contact">' + contact.join(" · ") + "</span>" : ""));
     var an = $("#annee");
     if (an) an.textContent = new Date().getFullYear();
   }
@@ -288,6 +293,13 @@
     var acc = c.accueil || {};
     remplir("#hero-photo", image(acc.photo, acc.photo_description, { prioritaire: true }));
     remplir("#tuiles", tuilesHtml(acc.tuiles));
+    // Bloc « Deux cabinets pour vous accueillir » : une photo par cabinet
+    var cabAcc = acc.cabinets || {};
+    ["gael", "guidel"].forEach(function (k) {
+      var p = cabAcc[k] || {};
+      var el = remplir("#photo-carte-" + k, rempli(p.photo) ? image(p.photo, p.photo_description, { largeur: 1200, hauteur: 900 }) : "");
+      if (el && !rempli(p.photo)) el.hidden = true;
+    });
 
     // Le massage ayurvédique
     var ay = c.massage_ayurvedique || {};

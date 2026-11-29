@@ -46,7 +46,7 @@
           <li><a href="plaisirs-d-offrir.html">Plaisirs d'offrir</a></li>
           <li><a href="derriere-les-mains.html">Derrière les mains</a></li>
           <li><a href="prendre-soin-de-soi.html">Prendre soin de soi</a></li>
-          <li><a href="cabinet.html">Le cabinet</a></li>
+          <li><a href="cabinet.html">Les cabinets</a></li>
         </ul>
       </nav>
       <a class="bouton bouton--plein entete__rdv" data-lien-reservation href="#contact">Prendre rendez-vous</a>
@@ -87,24 +87,46 @@
       </div>
     </section>
 
-    <section class="section cabinet pratique" id="pratique" aria-labelledby="titre-pratique">
-      <div class="conteneur">
-        <h2 id="titre-pratique" class="visuellement-cache">Infos pratiques</h2>
-        <div class="cabinet__infos">
-          <div class="cabinet__acces revele">
-            <h3><svg class="icone" aria-hidden="true"><use href="images/icones.svg#i-map-pin"></use></svg>Adresse et accès</h3>
+    <section class="section cabinets-accueil" id="pratique" aria-labelledby="titre-cabinets">
+      <div class="conteneur cabinets-accueil__grille">
+        <div class="cabinets-accueil__centre revele">
+          <span class="galet galet--turquoise" aria-hidden="true"></span>
+          <span class="galet galet--peche" aria-hidden="true"></span>
+          <h2 id="titre-cabinets" data-texte="accueil.cabinets.titre">Deux cabinets pour vous accueillir</h2>
+          <p data-texte="accueil.cabinets.texte"></p>
+        </div>
+
+        <article class="lieu-carte lieu-carte--gael revele" aria-labelledby="titre-lieu-gael">
+          <div class="lieu-carte__photo" id="photo-carte-gael"></div>
+          <div class="lieu-carte__corps">
+            <h3 id="titre-lieu-gael"><svg class="icone" aria-hidden="true"><use href="images/icones.svg#i-map-pin"></use></svg><span data-texte="cabinet.ville">Gaël</span></h3>
             <address id="adresse"></address>
-            <p class="pratique__liens">
+            <p class="lieu-carte__liens">
               <a class="lien-fleche" id="lien-itineraire" href="#" target="_blank" rel="noopener">Itinéraire <svg class="icone" aria-hidden="true"><use href="images/icones.svg#i-arrow-up-right"></use></svg></a>
-              <a class="lien-fleche" href="cabinet.html">Voir le cabinet, à Gaël et à Guidel <svg class="icone" aria-hidden="true"><use href="images/icones.svg#i-arrow-up-right"></use></svg></a>
+              <a class="lien-fleche" href="cabinet.html#gael">Voir le cabinet <svg class="icone" aria-hidden="true"><use href="images/icones.svg#i-arrow-up-right"></use></svg></a>
             </p>
-            <ul class="liste-simple" id="infos-pratiques"></ul>
           </div>
-          <div class="horaires revele">
-            <h3><svg class="icone" aria-hidden="true"><use href="images/icones.svg#i-clock"></use></svg><span data-texte="horaires.titre"></span></h3>
-            <dl class="horaires__liste" id="horaires"></dl>
-            <p class="horaires__note" data-texte="horaires.note"></p>
+        </article>
+        <div class="horaires lieu-info lieu-info--gael revele">
+          <h3><svg class="icone" aria-hidden="true"><use href="images/icones.svg#i-clock"></use></svg><span data-texte="horaires.titre"></span></h3>
+          <dl class="horaires__liste" id="horaires"></dl>
+          <p class="horaires__note" data-texte="horaires.note"></p>
+        </div>
+
+        <article class="lieu-carte lieu-carte--guidel revele" aria-labelledby="titre-lieu-guidel">
+          <div class="lieu-carte__photo" id="photo-carte-guidel"></div>
+          <div class="lieu-carte__corps">
+            <h3 id="titre-lieu-guidel"><svg class="icone" aria-hidden="true"><use href="images/icones.svg#i-map-pin"></use></svg><span data-texte="cabinet_guidel.ville">Guidel</span></h3>
+            <address id="adresse-guidel"></address>
+            <p class="lieu-carte__liens">
+              <a class="lien-fleche" id="lien-itineraire-guidel" href="#" target="_blank" rel="noopener">Itinéraire <svg class="icone" aria-hidden="true"><use href="images/icones.svg#i-arrow-up-right"></use></svg></a>
+              <a class="lien-fleche" href="cabinet.html#guidel">Voir le cabinet <svg class="icone" aria-hidden="true"><use href="images/icones.svg#i-arrow-up-right"></use></svg></a>
+            </p>
           </div>
+        </article>
+        <div class="lieu-info lieu-info--guidel revele">
+          <h3><svg class="icone" aria-hidden="true"><use href="images/icones.svg#i-calendar-check"></use></svg><span data-texte="accueil.cabinets.rendez_vous_titre"></span></h3>
+          <p data-texte="cabinet_guidel.texte"></p>
         </div>
       </div>
     </section>
