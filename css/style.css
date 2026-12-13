@@ -328,6 +328,7 @@ address { font-style: normal; }
   color: var(--texte-doux);
   max-width: 38ch;
   margin-bottom: 2rem;
+  white-space: pre-line; /* "\n" dans contenu.json = retour à la ligne */
 }
 .hero__actions {
   display: flex;
